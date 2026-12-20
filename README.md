@@ -19,13 +19,11 @@ CARE-Nanofiltration/
 │   ├── Supplementary_Data_1_NF270_48_Conditions.xlsx
 │   └── Supplementary_Data_2_LiMg_42_Membranes.xlsx
 ├── NF270/                                          # Commercial NF270 mixed-salt (NaCl/Na2SO4) workflows
-│   ├── 00_NF270_Results_Overview.ipynb             # Executed results summary (parity plots, metrics & partitioning)
 │   ├── run_nf270_parity_metrics.py                 # Standalone verification of Fig. 2 parity metrics
 │   ├── run_nf270_partitioning.py                   # Standalone reproduction of Fig. 3d–e & Table S3
 │   ├── INPUT.XLS / IONS.XLS / NF270.xlsx           # Solver templates & filtration input table
 │   └── 01_... to 09_... .ipynb                     # CARE reconstruction, coupling, profile & uncertainty workflows
 └── LiMg/                                           # Laboratory polyamide Li+/Mg2+ series workflows
-    ├── 00_LiMg_Results_Overview.ipynb              # Executed results summary (parity plots, metrics & partitioning)
     ├── run_limg_licl_residual_calibration.py       # Standalone reproduction of Fig. 4b & Table S4
     ├── run_limg_partitioning.py                    # Standalone reproduction of Fig. 4c & Table S5
     ├── INPUT.XLS / IONS.XLS                        # Solver templates (shared ΔX_e = 100 nm)
@@ -44,7 +42,6 @@ pip install -r requirements.txt
 
 ## Quick Verification (Runs Immediately Without External Solver Binaries)
 
-Open the pre-executed overview notebooks directly on GitHub (`NF270/00_NF270_Results_Overview.ipynb` and `LiMg/00_LiMg_Results_Overview.ipynb`), or run the standalone verification scripts locally:
 
 ```bash
 # 1. Commercial NF270 parity metrics (Main Text Fig. 2, Supplementary Data 1)

@@ -4,7 +4,6 @@ Supports **Main Text Figs. 2–3**, **Supplementary Figs. S4–S9**, **Supplemen
 
 | Script / Notebook | Description | Manuscript Link |
 | :--- | :--- | :--- |
-| `00_NF270_Results_Overview.ipynb` | **Executed summary notebook** displaying parity plots, accuracy metrics, and partitioning shares | Figs. 2–3, Table S3 |
 | `run_nf270_parity_metrics.py` | Standalone verification of parity metrics (no solver binary needed) | Fig. 2c, Supplementary Data 1 |
 | `run_nf270_partitioning.py` | Standalone steric/Donnan/dielectric partitioning calculation (no solver binary needed) | Fig. 3d–e, Table S3 |
 | `01_NF270_single_and_all_param_CARE.ipynb` | Single-parameter (1D) and four-parameter (4D) Gaussian-process CARE optimization | Fig. 2b, Fig. S4a–d, Fig. S7 |

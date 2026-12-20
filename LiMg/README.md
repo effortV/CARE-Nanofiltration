@@ -4,7 +4,6 @@ Supports **Main Text Fig. 4a–c**, **Supplementary Figs. S10–S11 and S17**, *
 
 | Script / Notebook | Description | Manuscript Link |
 | :--- | :--- | :--- |
-| `00_LiMg_Results_Overview.ipynb` | **Executed summary notebook** displaying MgCl₂/LiCl parity plots, metrics & interfacial partitioning | Fig. 4b–c, Tables S4–S5 |
 | `run_limg_licl_residual_calibration.py` | Standalone reproduction of direct MgCl₂ parity + 1D XGBoost LiCl residual calibration (no solver binary needed) | Fig. 4b, Table S4, Supplementary Data 2 |
 | `run_limg_partitioning.py` | Standalone interfacial partitioning calculation (`log₁₀Φ`) for Li⁺, Mg²⁺, Cl⁻ and SO₄²⁻ | Fig. 4c, Table S5 |
 | `01_LiMg_stage1_shared_length_dielectric_CARE.ipynb` | Stage-1 pooled CARE optimization of shared effective transport length Δ*X*_e and series dielectric state | Fig. 4a, Fig. S10 |
